@@ -18,7 +18,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
 # ----------------- ТОКЕН -----------------
-TOKEN = os.getenv("TOKEN")
+TOKEN = "8430252602:AAEcHfn_5699DdUTvc2cvXn5kFsjlzm-is0"
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
