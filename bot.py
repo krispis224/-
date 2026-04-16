@@ -4,7 +4,7 @@ import random
 import logging
 import os
 from pathlib import Path
-
+from background import keep_alive
 from aiogram import Bot, Dispatcher, F
 from aiogram.filters import Command
 from aiogram.types import (
@@ -12,7 +12,7 @@ from aiogram.types import (
     InlineKeyboardMarkup, InlineKeyboardButton,
     CallbackQuery, FSInputFile
 )
-
+keep_alive()
 # ----------------- Логи -----------------
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
